@@ -1,0 +1,59 @@
+.icon-lg {
+    font-size: 50px;
+    color: #198754;
+}
+
+#titulo{
+    text-align: center;
+    padding-top: 110px;
+    padding-bottom: 110px;
+    color: white;
+    background-image: url(../img/AdobeStock_246360083.jpeg);
+}
+
+#botones{
+    padding-top: 40px;
+    padding-bottom: 40px;
+    text-align: center;
+    background-color: #E8F9FF;
+}
+
+.icono{
+    font-size: 40px;
+}
+
+.texto_botones{
+    font-size: small;
+    color: gray;
+}
+
+#S3{
+    text-align: left;
+    text-align: justify;
+
+}
+
+.text_S31{
+    padding-top: 170px;
+    margin-left: 50px;
+}
+
+.text_S32{
+    margin-left: 50px;
+    margin-right: 50px;
+}
+
+.text_S41{
+    padding-top: 140px;
+    margin-left: 50px;
+}
+
+#footer{
+    background-color: #E8F9FF;
+    padding-top: 40px;
+    padding-bottom: 25px;
+}
+
+.espacio_boton{
+    padding-right: 10px;
+}
